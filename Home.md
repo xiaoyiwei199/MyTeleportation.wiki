@@ -12,6 +12,7 @@
 
 还有什么缺陷：一直按着Grip不方便；不适合多个玩家的情景；如果关系不是那么亲密，体验感不好
 
+
 ## Virtual Rotations for Maneuvering in Immersive Virtual Environments
 
 看论文目的：把他的交互用到我的项目里
@@ -47,14 +48,50 @@
 缺点：
 1. 计划阶段有些复杂
 
+## Getting There Together
+看论文目的：看发展史，因为下一篇论文讲的是在它的基础上的改进
+
+之前有什么问题：
+1. 之前的群体传送如果改变了原本的Formation，只能通过Physical walking来恢复。
+
+怎么解决的：
+1. 通过Formation Adjustments By navigator来实现，当navigator选择目的地的时候，可以设置组员的相对位置（还可以设置和自己的距离）
+2. Formation：现在是通过Mutual Confirmation确定的，两个人握住自己的虚拟手超过一秒组成小队
+3. Norming：只要目前没有计划的jummping,谁激活target specification谁就是navigator。
+4. 否定：在target specification阶段，如果passenger按下了touchpad button，就可以否决navigator的传送
+5. adjounring：单方面确认就可以了，按下separate button。
+
+问题：
+1. 需要观察某个感兴趣的物体的时候，用户倾向于切换到Individual navigation自己掌控视角
+2. 到了某个landmark经常会解散，如果准备前往下一个感兴趣的地方再合体
+
+好处或实验结果：
+
+
+还有什么缺陷：
+1. 我觉得formation没有做的很好，不适合多人场景，一个一个去确认和组队太麻烦了
+2. 如何让formation前用户快速地找到对方
+3. 如何快速地重新加入之前的队伍
+4. 如果做成多人的，performing对navigator的要求太高了
+5. performing可以拓展更多的方式，不只是Teleportation，比如steering，driving还有flying，看用户的喜好。
+
 ## Group Navigation for Guided Tours in Distributed Virtual Environments
 看论文的目的：查缺补漏，我看看有什么缺陷能改的，还有这篇论文也是我论文的基础
 
-之前有什么问题：VR Guided Tour需要应用；对guide和attendees来说不comprehensible，avoid collisions，more meaningful spatial arrangements；游客对场景不了解，让他自己Navigation可能会让他从游览当中分心；可能会让游览效率很低，每个人都用自己的Navigation的话要用很长时间；可能会丢失其他游客；没有针对多人（超过2人）的场景
+之前有什么问题：
+1. VR Guided Tour需要应用；
+2. 对guide和attendees来说不comprehensible，avoid collisions，more meaningful spatial arrangements；
+3. 游客对场景不了解，让他自己Navigation可能会让他从游览当中分心；
+4. 可能会让游览效率很低，每个人都用自己的Navigation的话要用很长时间；可能会丢失其他游客；
+5. 没有针对多人（超过2人）的场景，如果采用之前那种展示每个人的ray的话就会看起来很混乱；
 
 为什么要解决这个问题：
 
 怎么解决的：
+1. 解决collisions，可以改变小组的Spitial extent，通过缩小来躲避一些障碍。同时在preview avatar下面用convex hull来做碰撞检测，如果有发生就变红，表示不能够传送过去，并且如果preview avatar被遮挡了，那么遮挡它的物体会变得透明。
+2. 提出了四种预设的队形，适合interaction和观察感兴趣的东西
+3. 为了comprehensible，只会展示出自己的ray自己看得到，同时会在目的地设置avatar，然后当前位置的avatar变成透明
+4. 在队伍的新位置设置一个明显的中间点，让导游能够意识到队伍整体的中心在哪里
 
 好处：
 
@@ -63,3 +100,4 @@
 2. 可以试试Long-distance Teleportation，提供portals或者worlds-in-miniature来评估Group在终点的preview
 3. 人数量还不够大（现在是5-10），如果是一个班级或者一个旅游团呢？
 4. 优化点Comprensibility，Obstacle Avoidance, view optimization
+5. 用户建议把传送过去之后的view direction也作为一个可以自由变换的参数，而不是固定的
