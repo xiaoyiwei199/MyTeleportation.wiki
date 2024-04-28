@@ -101,3 +101,26 @@
 3. 人数量还不够大（现在是5-10），如果是一个班级或者一个旅游团呢？
 4. 优化点Comprensibility，Obstacle Avoidance, view optimization
 5. 用户建议把传送过去之后的view direction也作为一个可以自由变换的参数，而不是固定的
+
+## Effects of Walking Together in a Co-Located Virtual Reality Game
+之前有什么问题：
+
+没有人调查过多人场景（同一物理空间）时通过物理走路来移动和利用controller来移动的差别
+
+发现了什么：
+用物理走路social presense更强，更低的眩晕，注意力不会放在控制器上，但更担心两人会撞在一起
+
+做了什么实验：
+设计了一个14mx14m的场景，2v2的枪战游戏，每回合游戏最多3分钟，三局两胜
+测试了一下数据Social Presence、simulator sickness、Player experience
+Social Presence包含以下几个维度：互相存在感、互相注意力分配、互相理解信息、互相理解情绪、互相的感情互动和影响；互相行为影响
+simulator sickness包括：眼部疲劳、头晕、胃部不适等16个症状，从0-3分
+Player experience包括自制的5个问题：玩家在游戏中对自己能力的感知；运动是否自如；是否忘记正在使用controller；想要保持距离的程度；投入程度
+
+怎么证明的：
+
+数据：
+
+结论：
+
+
