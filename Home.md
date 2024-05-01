@@ -123,4 +123,12 @@ Player experience包括自制的5个问题：玩家在游戏中对自己能力�
 
 结论：
 
+## An Evaluation of View Rotation Techniques for Seated Navigation in Virtual Reality
+摘要：主要讲了joystick可以很方便的让用户在VR世界当中转向，但是会带来眩晕感和Disorientation的问题，但没有具体的数据来说明影响有多大，所以这篇论文就去干了这件事，研究了许多常用的在VR当中进行转向的方法，看看这些方法有多大影响。
 
+Introduction：实验被分为了两类，一个是discrete来更新rotation，另一个是continuous来更新rotation
+continuous：因为不间断，所以用户更好理解rotation；但由于mismatch between虚拟的旋转和real world physical cues for orientation and motion，可能会带来一些眩晕、disorientation或者恶心等问题。
+discrete：就像snap turn一样，减少了mismatch；但may negatively affect spatial understanding or sense of orientation
+测试了4种方法：joystick rotation；resetting（不知道啥意思）；field-of-view reduction（不知道啥意思）；rotational gains（不知道啥意思）；分别关于眩晕、spatial orientation还有entertainment这三个方面进行了测试
+怎么测试的：传过一系列的房间
+Teleportation会造成disorientation
