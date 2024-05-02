@@ -126,7 +126,13 @@ Player experience包括自制的5个问题：玩家在游戏中对自己能力�
 ## An Evaluation of View Rotation Techniques for Seated Navigation in Virtual Reality
 摘要：主要讲了joystick可以很方便的让用户在VR世界当中转向，但是会带来眩晕感和Disorientation的问题，但没有具体的数据来说明影响有多大，所以这篇论文就去干了这件事，研究了许多常用的在VR当中进行转向的方法，看看这些方法有多大影响。
 
-Introduction：实验被分为了两类，一个是discrete来更新rotation，另一个是continuous来更新rotation
+Introduction：实验被分为了两类，实验1是关于Discrete joystick rotation、Resetting和amplified resetting的，会做三个实验。
+实验环境：设置了一个13.25m的正方形，这样的正方形有100个，然后每个房间中间有个3D物体做参考物，比如是辆车或者钢琴或者沙发等等，当他们在房间内转向后可以用它作为参考物。
+第一个实验是关于spatial orientation的，它通过virtual travel along a path来进行这方面的测试，每当用户到一个房间都会看到一个蓝色的圆圈在房间里，用户需要收集这个圆圈，然后下一个圆圈就会在随机的相邻房间里出现。一共需要走过10个房间，最后一个房间的ring是橙色的，代表路线结束。路线中一定包含一个需要用户做180度旋转的路线，旋转后回到上一个房间再次收集圆圈。
+第二个实验是关于 an egocentric pointing task,主要是关乎于angular error的。当用户走到终点后，他们要面向最开始他们所处的房间，通过用户面向的方向和实际的方向统计angular error
+第三个实验是关于 egocentric pointing task，主要是关乎于positional error的。当用户做完测试2，给他们一个Top view视图，并且标注了最后一个房间，以及这个房间周围四个房间的参考物体是什么，用户需要指出他们最开始的房间在哪里。通过用户的选择和实际房间所处的位置，算出positioanl error,通过纵向和横向相差的房间数来计算。
+第一类实验的结果：Amplified resetting最不适并且头晕
+
 continuous：因为不间断，所以用户更好理解rotation；但由于mismatch between虚拟的旋转和real world physical cues for orientation and motion，可能会带来一些眩晕、disorientation或者恶心等问题。
 discrete：就像snap turn一样，减少了mismatch；但may negatively affect spatial understanding or sense of orientation
 测试了4种方法：joystick rotation；resetting（不知道啥意思）；field-of-view reduction（不知道啥意思）；rotational gains（不知道啥意思）；分别关于眩晕、spatial orientation还有entertainment这三个方面进行了测试
